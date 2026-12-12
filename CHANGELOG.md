@@ -1,5 +1,19 @@
 # Changelog
 
+Version v2.1.11
+--------------------
+Released: 2026-12-12
+
+🐛 Bug Fixes:
+- Adapt to new rust behaviour for coverage
+- *(container)* Update image docker.io/library/alpine to v3.25.0
+- *(container)* Update image docker.io/library/rust to v1.100.1
+
+⚙️ Miscellaneous Tasks:
+- *(builder)* Update image rust-builder to v202611121610
+- Synced file(s) with heathcliff26/ci
+- *(builder)* Update image rust-builder to v202612110548
+
 Version v2.1.10
 --------------------
 Released: 2026-11-12
@@ -11,6 +25,7 @@ Released: 2026-11-12
 ⚙️ Miscellaneous Tasks:
 - *(container)* Update image docker.io/library/alpine to f59abe6
 - *(builder)* Update image ghcr.io/heathcliff26/rust-builder to v202611110607
+- *(release)* Bump crate version to v2.1.10
 
 Version v2.1.9
 --------------------

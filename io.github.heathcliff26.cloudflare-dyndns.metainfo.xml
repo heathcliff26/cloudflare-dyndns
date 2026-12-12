@@ -22,6 +22,18 @@
     <category>Utility</category>
   </categories>
   <releases>
+    <release type="stable" version="v2.1.11" date="2026-12-12T00:00:00Z">
+      <description>
+        <p>🐛 Bug Fixes:</p>
+        <p>Adapt to new rust behaviour for coverage</p>
+        <p>*(container)* Update image docker.io/library/alpine to v3.25.0</p>
+        <p>*(container)* Update image docker.io/library/rust to v1.100.1</p>
+        <p>⚙️ Miscellaneous Tasks:</p>
+        <p>*(builder)* Update image rust-builder to v202611121610</p>
+        <p>Synced file(s) with heathcliff26/ci</p>
+        <p>*(builder)* Update image rust-builder to v202612110548</p>
+      </description>
+    </release>
     <release type="stable" version="v2.1.10" date="2026-11-12T00:00:00Z">
       <description>
         <p>🐛 Bug Fixes:</p>
@@ -30,6 +42,7 @@
         <p>⚙️ Miscellaneous Tasks:</p>
         <p>*(container)* Update image docker.io/library/alpine to f59abe6</p>
         <p>*(builder)* Update image ghcr.io/heathcliff26/rust-builder to v202611110607</p>
+        <p>*(release)* Bump crate version to v2.1.10</p>
       </description>
     </release>
     <release type="stable" version="v2.1.9" date="2026-11-07T00:00:00Z">
